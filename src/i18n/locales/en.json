@@ -1,0 +1,241 @@
+{
+  "brand": {
+    "name": "ATME Dienstleistung",
+    "tagline": "Security · Cleaning · Software"
+  },
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "about": "About Us",
+    "contact": "Contact",
+    "login": "Employee Login"
+  },
+  "home": {
+    "hero": {
+      "title": "Your reliable partner for security, cleaning & software",
+      "subtitle": "ATME Dienstleistung provides professional security services, building cleaning and custom software development – all from a single source.",
+      "ctaQuote": "Request a quote",
+      "ctaServices": "Our services"
+    },
+    "servicesTitle": "Our Services",
+    "servicesSubtitle": "Three core areas, one reliable partner.",
+    "learnMore": "Learn more",
+    "eyebrow": { "services": "Services", "why": "Why ATME" },
+    "trust": [
+      "24/7 availability",
+      "Trained & vetted staff",
+      "Insured & reliable",
+      "Regional & nationwide"
+    ],
+    "whyTitle": "Why ATME?",
+    "whySubtitle": "What sets us apart and what you can rely on.",
+    "features": [
+      {
+        "title": "Reliability",
+        "desc": "You can count on us – punctual, thorough and transparent."
+      },
+      {
+        "title": "Qualified staff",
+        "desc": "Trained and experienced professionals in every field."
+      },
+      {
+        "title": "Tailored solutions",
+        "desc": "Concepts that fit your requirements exactly."
+      },
+      {
+        "title": "All from one source",
+        "desc": "Security, cleaning and software with a single partner."
+      }
+    ],
+    "cta": {
+      "title": "Ready to get started?",
+      "subtitle": "Contact us for a free, no-obligation quote.",
+      "button": "Get in touch"
+    }
+  },
+  "services": {
+    "title": "Our Services",
+    "subtitle": "Professional services for companies, institutions and organizations.",
+    "items": {
+      "security": {
+        "title": "Security Services",
+        "short": "Professional security solutions for properties, events and people – reliable around the clock.",
+        "desc": "Our trained security personnel protect your property, your employees and your guests. From premises protection to event security, we develop tailored security concepts.",
+        "points": [
+          "Premises & facility protection",
+          "Reception & gate service",
+          "Event & construction site security",
+          "Patrol & inspection services",
+          "Fire watch & emergency services"
+        ]
+      },
+      "cleaning": {
+        "title": "Building Cleaning",
+        "short": "Thorough and reliable cleaning for offices, buildings and facilities of any size.",
+        "desc": "We keep your premises clean and well maintained. Our cleaning team works carefully, discreetly and to the highest hygiene standards.",
+        "points": [
+          "Maintenance & office cleaning",
+          "Deep & post-construction cleaning",
+          "Glass & window cleaning",
+          "Staircases & common areas",
+          "Industrial & medical-practice cleaning"
+        ]
+      },
+      "software": {
+        "title": "Software Development",
+        "short": "Custom web, mobile and AI solutions that move your business forward.",
+        "desc": "Our development team builds modern software – from web applications and mobile apps to AI-powered systems and APIs.",
+        "points": [
+          "Web applications",
+          "Mobile apps (iOS & Android)",
+          "UI/UX design",
+          "API development & integration",
+          "AI & data solutions"
+        ]
+      }
+    }
+  },
+  "about": {
+    "title": "About Us",
+    "intro": "ATME Dienstleistung is your partner for security, cleaning and software development. We combine traditional services with modern technology – reliable, professional and customer-focused.",
+    "missionTitle": "Our Mission",
+    "mission": "We want to take the load off companies and institutions: through secure premises, clean spaces and intelligent software. This lets our clients focus on what really matters.",
+    "valuesTitle": "Our Values",
+    "values": [
+      {
+        "title": "Integrity",
+        "desc": "We act honestly, transparently and responsibly."
+      },
+      {
+        "title": "Quality",
+        "desc": "We deliver results that convince."
+      },
+      {
+        "title": "Customer focus",
+        "desc": "Your satisfaction is at the heart of what we do."
+      },
+      {
+        "title": "Innovation",
+        "desc": "We rely on modern methods and technologies."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Have questions or need a quote? Send us a message.",
+    "form": {
+      "name": "Name",
+      "email": "Email",
+      "subject": "Subject",
+      "message": "Message",
+      "send": "Send message",
+      "success": "Thank you! Your email client has been opened with your message.",
+      "errorRequired": "Please fill in all fields.",
+      "errorEmail": "Please enter a valid email address."
+    },
+    "info": {
+      "title": "Contact details",
+      "addressLabel": "Address",
+      "phoneLabel": "Phone",
+      "emailLabel": "Email",
+      "hoursLabel": "Opening hours",
+      "address": "[Street No., ZIP City]",
+      "phone": "[+49 (0) 000 000000]",
+      "email": "[info@atme-dienstleistung.de]",
+      "hours": "Mon–Fri: 08:00–18:00"
+    }
+  },
+  "footer": {
+    "about": "Your partner for security, cleaning and software development – all from a single source.",
+    "servicesTitle": "Services",
+    "companyTitle": "Company",
+    "legalTitle": "Legal",
+    "rights": "All rights reserved."
+  },
+  "legal": {
+    "impressum": {
+      "title": "Imprint",
+      "providerTitle": "Information pursuant to § 5 TMG",
+      "company": "[Company name / ATME Dienstleistung]",
+      "address": "[Street No.]\n[ZIP City]",
+      "representedTitle": "Represented by",
+      "represented": "[Managing Director: First and last name]",
+      "contactTitle": "Contact",
+      "contact": "Phone: [+49 ...]\nEmail: [info@atme-dienstleistung.de]",
+      "registerTitle": "Register entry",
+      "register": "[Commercial register: Local court ...]\n[Registration number: HRB ...]",
+      "vatTitle": "VAT ID",
+      "vat": "[VAT identification number under § 27 a UStG: DE ...]",
+      "note": "Note: Please replace the placeholders marked with [...] with your legally binding details."
+    },
+    "datenschutz": {
+      "title": "Privacy Policy",
+      "intro": "Protecting your personal data is important to us. Below we inform you about the collection and use of your data when visiting this website.",
+      "responsibleTitle": "1. Controller",
+      "responsible": "[Company name / ATME Dienstleistung]\n[Street No., ZIP City]\n[Email: info@atme-dienstleistung.de]",
+      "dataTitle": "2. Collection and processing of data",
+      "data": "When you visit this website, technically necessary data (e.g. IP address, date and time of access) is processed. If you contact us via the contact form, we process the data you provide solely to handle your request.",
+      "rightsTitle": "3. Your rights",
+      "rights": "You have the right to access, rectify, erase and restrict the processing of your personal data, as well as the right to object and to lodge a complaint with the competent supervisory authority.",
+      "note": "Note: This is a simplified template. Please have your privacy policy reviewed legally and adapt it to your actual processing activities."
+    }
+  },
+  "auth": {
+    "title": "ATME Dienstleistung",
+    "subtitle": "Management System – sign in to continue",
+    "username": "Username",
+    "password": "Password",
+    "signIn": "Sign in",
+    "signingIn": "Signing in…",
+    "invalid": "Invalid username or password.",
+    "backToSite": "Back to website",
+    "togglePassword": "Toggle password visibility"
+  },
+  "dashboard": {
+    "welcome": "Welcome back, {{name}} 👋",
+    "subtitle": "ATME Dienstleistung – Management System",
+    "account": "Your account",
+    "modulesTitle": "Modules",
+    "superuser": "Superuser",
+    "staff": "Staff",
+    "inactive": "Inactive"
+  },
+  "modules": {
+    "dashboard": { "label": "Dashboard" },
+    "employees": {
+      "label": "Employees",
+      "desc": "Manage staff, roles & specialties"
+    },
+    "customers": {
+      "label": "Customers",
+      "desc": "Companies, schools & organizations"
+    },
+    "projects": {
+      "label": "Projects",
+      "desc": "Software projects, tasks & comments"
+    },
+    "operations": {
+      "label": "Operations",
+      "desc": "Sites & service assignments"
+    },
+    "chat": {
+      "label": "Chat",
+      "desc": "Real-time messaging & documentation"
+    }
+  },
+  "common": {
+    "comingSoon": "Coming soon",
+    "comingSoonDesc": "The \"{{title}}\" module will be built next.",
+    "buildStep": "Build step {{step}}",
+    "notFoundTitle": "Page not found",
+    "backHome": "Back to home",
+    "backToDashboard": "Back to dashboard",
+    "lightMode": "Light mode",
+    "darkMode": "Dark mode",
+    "account": "Account",
+    "logout": "Logout",
+    "menu": "Menu",
+    "signedInAs": "Signed in as",
+    "language": "Language"
+  }
+}

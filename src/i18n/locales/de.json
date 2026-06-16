@@ -1,0 +1,241 @@
+{
+  "brand": {
+    "name": "ATME Dienstleistung",
+    "tagline": "Sicherheit · Reinigung · Software"
+  },
+  "nav": {
+    "home": "Startseite",
+    "services": "Leistungen",
+    "about": "Über uns",
+    "contact": "Kontakt",
+    "login": "Mitarbeiter-Login"
+  },
+  "home": {
+    "hero": {
+      "title": "Ihr zuverlässiger Partner für Sicherheit, Reinigung & Software",
+      "subtitle": "ATME Dienstleistung bietet professionelle Sicherheitsdienste, Gebäudereinigung und maßgeschneiderte Softwareentwicklung – alles aus einer Hand.",
+      "ctaQuote": "Angebot anfordern",
+      "ctaServices": "Unsere Leistungen"
+    },
+    "servicesTitle": "Unsere Leistungen",
+    "servicesSubtitle": "Drei Kernbereiche, ein verlässlicher Partner.",
+    "learnMore": "Mehr erfahren",
+    "eyebrow": { "services": "Leistungen", "why": "Warum ATME" },
+    "trust": [
+      "24/7 Erreichbarkeit",
+      "Geschultes & geprüftes Personal",
+      "Versichert & zuverlässig",
+      "Regional & deutschlandweit"
+    ],
+    "whyTitle": "Warum ATME?",
+    "whySubtitle": "Was uns auszeichnet und worauf Sie sich verlassen können.",
+    "features": [
+      {
+        "title": "Zuverlässigkeit",
+        "desc": "Auf uns ist Verlass – pünktlich, gründlich und transparent."
+      },
+      {
+        "title": "Qualifiziertes Personal",
+        "desc": "Geschulte und erfahrene Fachkräfte in jedem Bereich."
+      },
+      {
+        "title": "Maßgeschneiderte Lösungen",
+        "desc": "Konzepte, die genau zu Ihren Anforderungen passen."
+      },
+      {
+        "title": "Alles aus einer Hand",
+        "desc": "Sicherheit, Reinigung und Software bei einem Partner."
+      }
+    ],
+    "cta": {
+      "title": "Bereit, mit uns zu starten?",
+      "subtitle": "Kontaktieren Sie uns für ein unverbindliches Angebot.",
+      "button": "Kontaktieren Sie uns"
+    }
+  },
+  "services": {
+    "title": "Unsere Leistungen",
+    "subtitle": "Professionelle Dienstleistungen für Unternehmen, Einrichtungen und Organisationen.",
+    "items": {
+      "security": {
+        "title": "Sicherheitsdienst",
+        "short": "Professionelle Sicherheitslösungen für Objekte, Veranstaltungen und Personen – zuverlässig rund um die Uhr.",
+        "desc": "Unser geschultes Sicherheitspersonal schützt Ihr Eigentum, Ihre Mitarbeiter und Ihre Gäste. Vom Objektschutz bis zum Veranstaltungsschutz entwickeln wir maßgeschneiderte Sicherheitskonzepte.",
+        "points": [
+          "Objekt- und Werkschutz",
+          "Empfangs- und Pfortendienst",
+          "Veranstaltungs- und Baustellenbewachung",
+          "Streifen- und Kontrolldienste",
+          "Brandwache und Notdienste"
+        ]
+      },
+      "cleaning": {
+        "title": "Gebäudereinigung",
+        "short": "Gründliche und zuverlässige Reinigung für Büros, Gebäude und Einrichtungen jeder Größe.",
+        "desc": "Wir sorgen für saubere und gepflegte Räumlichkeiten. Unser Reinigungsteam arbeitet sorgfältig, diskret und nach höchsten Hygienestandards.",
+        "points": [
+          "Unterhalts- und Büroreinigung",
+          "Grund- und Bauschlussreinigung",
+          "Glas- und Fensterreinigung",
+          "Treppenhaus- und Gemeinschaftsflächen",
+          "Industrie- und Praxisreinigung"
+        ]
+      },
+      "software": {
+        "title": "Softwareentwicklung",
+        "short": "Maßgeschneiderte Web-, Mobile- und KI-Lösungen, die Ihr Unternehmen voranbringen.",
+        "desc": "Unser Entwicklerteam realisiert moderne Software – von Webanwendungen über mobile Apps bis hin zu KI-gestützten Systemen und APIs.",
+        "points": [
+          "Web-Anwendungen",
+          "Mobile Apps (iOS & Android)",
+          "UI/UX-Design",
+          "API-Entwicklung & Integration",
+          "KI- und Datenlösungen"
+        ]
+      }
+    }
+  },
+  "about": {
+    "title": "Über uns",
+    "intro": "ATME Dienstleistung ist Ihr Partner für Sicherheit, Reinigung und Softwareentwicklung. Wir verbinden klassische Dienstleistungen mit moderner Technologie – zuverlässig, professionell und kundenorientiert.",
+    "missionTitle": "Unsere Mission",
+    "mission": "Wir möchten Unternehmen und Einrichtungen den Rücken freihalten: durch sichere Objekte, saubere Räume und intelligente Software. So können sich unsere Kunden auf das konzentrieren, was wirklich zählt.",
+    "valuesTitle": "Unsere Werte",
+    "values": [
+      {
+        "title": "Integrität",
+        "desc": "Wir handeln ehrlich, transparent und verantwortungsvoll."
+      },
+      {
+        "title": "Qualität",
+        "desc": "Wir liefern Ergebnisse, die überzeugen."
+      },
+      {
+        "title": "Kundenorientierung",
+        "desc": "Ihre Zufriedenheit steht im Mittelpunkt unseres Handelns."
+      },
+      {
+        "title": "Innovation",
+        "desc": "Wir setzen auf moderne Methoden und Technologien."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Kontakt",
+    "subtitle": "Haben Sie Fragen oder benötigen Sie ein Angebot? Schreiben Sie uns.",
+    "form": {
+      "name": "Name",
+      "email": "E-Mail",
+      "subject": "Betreff",
+      "message": "Nachricht",
+      "send": "Nachricht senden",
+      "success": "Vielen Dank! Ihr E-Mail-Programm wurde mit Ihrer Nachricht geöffnet.",
+      "errorRequired": "Bitte füllen Sie alle Felder aus.",
+      "errorEmail": "Bitte geben Sie eine gültige E-Mail-Adresse ein."
+    },
+    "info": {
+      "title": "Kontaktdaten",
+      "addressLabel": "Adresse",
+      "phoneLabel": "Telefon",
+      "emailLabel": "E-Mail",
+      "hoursLabel": "Öffnungszeiten",
+      "address": "[Straße Nr., PLZ Stadt]",
+      "phone": "[+49 (0) 000 000000]",
+      "email": "[info@atme-dienstleistung.de]",
+      "hours": "Mo–Fr: 08:00–18:00 Uhr"
+    }
+  },
+  "footer": {
+    "about": "Ihr Partner für Sicherheit, Reinigung und Softwareentwicklung – alles aus einer Hand.",
+    "servicesTitle": "Leistungen",
+    "companyTitle": "Unternehmen",
+    "legalTitle": "Rechtliches",
+    "rights": "Alle Rechte vorbehalten."
+  },
+  "legal": {
+    "impressum": {
+      "title": "Impressum",
+      "providerTitle": "Angaben gemäß § 5 TMG",
+      "company": "[Firmenname / ATME Dienstleistung]",
+      "address": "[Straße Nr.]\n[PLZ Stadt]",
+      "representedTitle": "Vertreten durch",
+      "represented": "[Geschäftsführer/in: Vor- und Nachname]",
+      "contactTitle": "Kontakt",
+      "contact": "Telefon: [+49 ...]\nE-Mail: [info@atme-dienstleistung.de]",
+      "registerTitle": "Registereintrag",
+      "register": "[Handelsregister: Amtsgericht ...]\n[Registernummer: HRB ...]",
+      "vatTitle": "Umsatzsteuer-ID",
+      "vat": "[USt-IdNr. gemäß § 27 a UStG: DE ...]",
+      "note": "Hinweis: Bitte ersetzen Sie die mit [...] markierten Platzhalter durch Ihre rechtsverbindlichen Angaben."
+    },
+    "datenschutz": {
+      "title": "Datenschutzerklärung",
+      "intro": "Der Schutz Ihrer personenbezogenen Daten ist uns wichtig. Nachfolgend informieren wir Sie über die Erhebung und Verwendung Ihrer Daten beim Besuch dieser Website.",
+      "responsibleTitle": "1. Verantwortliche Stelle",
+      "responsible": "[Firmenname / ATME Dienstleistung]\n[Straße Nr., PLZ Stadt]\n[E-Mail: info@atme-dienstleistung.de]",
+      "dataTitle": "2. Erhebung und Verarbeitung von Daten",
+      "data": "Beim Besuch dieser Website werden technisch notwendige Daten (z. B. IP-Adresse, Datum und Uhrzeit des Zugriffs) verarbeitet. Wenn Sie uns über das Kontaktformular kontaktieren, verarbeiten wir die von Ihnen angegebenen Daten ausschließlich zur Bearbeitung Ihrer Anfrage.",
+      "rightsTitle": "3. Ihre Rechte",
+      "rights": "Sie haben das Recht auf Auskunft, Berichtigung, Löschung und Einschränkung der Verarbeitung Ihrer personenbezogenen Daten sowie ein Widerspruchs- und Beschwerderecht bei der zuständigen Aufsichtsbehörde.",
+      "note": "Hinweis: Dies ist eine vereinfachte Vorlage. Bitte lassen Sie Ihre Datenschutzerklärung rechtlich prüfen und an Ihre tatsächlichen Verarbeitungsvorgänge anpassen."
+    }
+  },
+  "auth": {
+    "title": "ATME Dienstleistung",
+    "subtitle": "Management-System – zum Fortfahren anmelden",
+    "username": "Benutzername",
+    "password": "Passwort",
+    "signIn": "Anmelden",
+    "signingIn": "Anmeldung…",
+    "invalid": "Ungültiger Benutzername oder Passwort.",
+    "backToSite": "Zurück zur Website",
+    "togglePassword": "Passwort-Sichtbarkeit umschalten"
+  },
+  "dashboard": {
+    "welcome": "Willkommen zurück, {{name}} 👋",
+    "subtitle": "ATME Dienstleistung – Management-System",
+    "account": "Ihr Konto",
+    "modulesTitle": "Module",
+    "superuser": "Administrator",
+    "staff": "Mitarbeiter",
+    "inactive": "Inaktiv"
+  },
+  "modules": {
+    "dashboard": { "label": "Dashboard" },
+    "employees": {
+      "label": "Mitarbeiter",
+      "desc": "Personal, Rollen & Fachgebiete verwalten"
+    },
+    "customers": {
+      "label": "Kunden",
+      "desc": "Unternehmen, Schulen & Organisationen"
+    },
+    "projects": {
+      "label": "Projekte",
+      "desc": "Softwareprojekte, Aufgaben & Kommentare"
+    },
+    "operations": {
+      "label": "Einsätze",
+      "desc": "Standorte & Service-Zuweisungen"
+    },
+    "chat": {
+      "label": "Chat",
+      "desc": "Echtzeit-Nachrichten & Dokumentation"
+    }
+  },
+  "common": {
+    "comingSoon": "Demnächst verfügbar",
+    "comingSoonDesc": "Das Modul „{{title}}“ wird als Nächstes entwickelt.",
+    "buildStep": "Bau-Schritt {{step}}",
+    "notFoundTitle": "Seite nicht gefunden",
+    "backHome": "Zurück zur Startseite",
+    "backToDashboard": "Zurück zum Dashboard",
+    "lightMode": "Heller Modus",
+    "darkMode": "Dunkler Modus",
+    "account": "Konto",
+    "logout": "Abmelden",
+    "menu": "Menü",
+    "signedInAs": "Angemeldet als",
+    "language": "Sprache"
+  }
+}

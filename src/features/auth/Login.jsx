@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { useNavigate, useLocation, Navigate } from 'react-router-dom'
 import { useDispatch, useSelector } from 'react-redux'
+import { useTranslation } from 'react-i18next'
 import {
   Avatar,
   Box,
@@ -14,11 +15,7 @@ import {
   Typography,
   Alert,
 } from '@mui/material'
-import {
-  LockOutlined,
-  Visibility,
-  VisibilityOff,
-} from '@mui/icons-material'
+import { LockOutlined, Visibility, VisibilityOff } from '@mui/icons-material'
 import { useLoginMutation } from './authApi'
 import {
   setCredentials,
@@ -28,6 +25,7 @@ import {
 import { getErrorMessage } from '../../utils/errors'
 
 export default function Login() {
+  const { t } = useTranslation()
   const [username, setUsername] = useState('')
   const [password, setPassword] = useState('')
   const [showPassword, setShowPassword] = useState(false)
@@ -70,7 +68,7 @@ export default function Login() {
 
       navigate(from, { replace: true })
     } catch (err) {
-      setErrorMsg(getErrorMessage(err, 'Invalid username or password.'))
+      setErrorMsg(getErrorMessage(err, t('auth.invalid')))
     }
   }
 
@@ -82,8 +80,7 @@ export default function Login() {
         alignItems: 'center',
         justifyContent: 'center',
         p: 2,
-        background:
-          'linear-gradient(135deg, #1565c0 0%, #00897b 100%)',
+        background: 'linear-gradient(135deg, #1565c0 0%, #00897b 100%)',
       }}
     >
       <Paper
@@ -95,9 +92,9 @@ export default function Login() {
             <LockOutlined />
           </Avatar>
           <Box textAlign="center">
-            <Typography variant="h5">ATME Dienstleistung</Typography>
+            <Typography variant="h5">{t('auth.title')}</Typography>
             <Typography variant="body2" color="text.secondary">
-              Management System — sign in to continue
+              {t('auth.subtitle')}
             </Typography>
           </Box>
         </Stack>
@@ -111,7 +108,7 @@ export default function Login() {
         <Box component="form" onSubmit={handleSubmit} noValidate>
           <Stack spacing={2}>
             <TextField
-              label="Username"
+              label={t('auth.username')}
               value={username}
               onChange={(e) => setUsername(e.target.value)}
               autoFocus
@@ -120,7 +117,7 @@ export default function Login() {
               autoComplete="username"
             />
             <TextField
-              label="Password"
+              label={t('auth.password')}
               type={showPassword ? 'text' : 'password'}
               value={password}
               onChange={(e) => setPassword(e.target.value)}
@@ -133,7 +130,7 @@ export default function Login() {
                     <IconButton
                       onClick={() => setShowPassword((v) => !v)}
                       edge="end"
-                      aria-label="toggle password visibility"
+                      aria-label={t('auth.togglePassword')}
                     >
                       {showPassword ? <VisibilityOff /> : <Visibility />}
                     </IconButton>
@@ -151,7 +148,7 @@ export default function Login() {
                 isLoading ? <CircularProgress size={18} color="inherit" /> : null
               }
             >
-              {isLoading ? 'Signing in…' : 'Sign in'}
+              {isLoading ? t('auth.signingIn') : t('auth.signIn')}
             </Button>
           </Stack>
         </Box>

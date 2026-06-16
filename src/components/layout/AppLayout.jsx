@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { Outlet, useNavigate, useLocation, Link as RouterLink } from 'react-router-dom'
 import { useDispatch, useSelector } from 'react-redux'
+import { useTranslation } from 'react-i18next'
 import {
   AppBar,
   Avatar,
@@ -28,6 +29,7 @@ import { toggleMode } from '../../features/ui/uiSlice'
 import { logout, selectCurrentUser } from '../../features/auth/authSlice'
 import { displayName, initialsOf } from '../../features/auth/roles'
 import { USER_TYPE_LABELS, labelFor } from '../../constants/enums'
+import LanguageSwitcher from '../LanguageSwitcher'
 import { navItems } from './navConfig'
 
 const DRAWER_WIDTH = 248
@@ -36,6 +38,7 @@ export default function AppLayout() {
   const [mobileOpen, setMobileOpen] = useState(false)
   const [anchorEl, setAnchorEl] = useState(null)
 
+  const { t } = useTranslation()
   const dispatch = useDispatch()
   const navigate = useNavigate()
   const location = useLocation()
@@ -50,12 +53,19 @@ export default function AppLayout() {
     navigate('/login', { replace: true })
   }
 
+  // Dashboard home is the index route at exactly /; other items match by prefix.
   const isActive = (to) =>
     to === '/' ? location.pathname === '/' : location.pathname.startsWith(to)
 
+  const activeItem = visibleItems.find((i) => isActive(i.to))
+
   const drawerContent = (
     <Box sx={{ display: 'flex', flexDirection: 'column', height: '100%' }}>
-      <Toolbar sx={{ gap: 1.5 }}>
+      <Toolbar
+        component={RouterLink}
+        to="/"
+        sx={{ gap: 1.5, textDecoration: 'none', color: 'inherit' }}
+      >
         <Avatar
           variant="rounded"
           src="/favicon.svg"
@@ -82,7 +92,7 @@ export default function AppLayout() {
               sx={{ borderRadius: 2 }}
             >
               <ListItemIcon sx={{ minWidth: 40 }}>{item.icon}</ListItemIcon>
-              <ListItemText primary={item.label} />
+              <ListItemText primary={t(item.labelKey)} />
             </ListItemButton>
           </ListItem>
         ))}
@@ -90,7 +100,7 @@ export default function AppLayout() {
       <Divider />
       <Box sx={{ p: 2 }}>
         <Typography variant="caption" color="text.secondary">
-          Signed in as
+          {t('common.signedInAs')}
         </Typography>
         <Typography variant="body2" fontWeight={600} noWrap>
           {displayName(user)}
@@ -129,16 +139,18 @@ export default function AppLayout() {
             <MenuIcon />
           </IconButton>
           <Typography variant="h6" sx={{ flexGrow: 1 }}>
-            {visibleItems.find((i) => isActive(i.to))?.label || 'ATME Dienstleistung'}
+            {activeItem ? t(activeItem.labelKey) : 'ATME Dienstleistung'}
           </Typography>
 
-          <Tooltip title={mode === 'dark' ? 'Light mode' : 'Dark mode'}>
+          <LanguageSwitcher />
+
+          <Tooltip title={mode === 'dark' ? t('common.lightMode') : t('common.darkMode')}>
             <IconButton color="inherit" onClick={() => dispatch(toggleMode())}>
               {mode === 'dark' ? <LightModeIcon /> : <DarkModeIcon />}
             </IconButton>
           </Tooltip>
 
-          <Tooltip title="Account">
+          <Tooltip title={t('common.account')}>
             <IconButton onClick={(e) => setAnchorEl(e.currentTarget)} sx={{ ml: 0.5 }}>
               <Avatar sx={{ width: 34, height: 34, bgcolor: 'secondary.main' }}>
                 {initialsOf(user)}
@@ -163,7 +175,7 @@ export default function AppLayout() {
               <ListItemIcon>
                 <LogoutIcon fontSize="small" />
               </ListItemIcon>
-              Logout
+              {t('common.logout')}
             </MenuItem>
           </Menu>
         </Toolbar>
@@ -189,6 +201,10 @@ export default function AppLayout() {
         open
         sx={{
           display: { xs: 'none', md: 'block' },
+          // Reserve the drawer's width in the flex layout so the fixed paper
+          // doesn't overlap the main content.
+          width: DRAWER_WIDTH,
+          flexShrink: 0,
           '& .MuiDrawer-paper': {
             width: DRAWER_WIDTH,
             boxSizing: 'border-box',
@@ -204,7 +220,6 @@ export default function AppLayout() {
         component="main"
         sx={{
           flexGrow: 1,
-          width: { md: `calc(100% - ${DRAWER_WIDTH}px)` },
           minWidth: 0,
         }}
       >

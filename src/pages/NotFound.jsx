@@ -1,7 +1,10 @@
 import { Link as RouterLink } from 'react-router-dom'
+import { useTranslation } from 'react-i18next'
 import { Box, Button, Typography, Stack } from '@mui/material'
 
 export default function NotFound() {
+  const { t } = useTranslation()
+
   return (
     <Box
       sx={{
@@ -16,9 +19,9 @@ export default function NotFound() {
         <Typography variant="h2" fontWeight={800} color="primary">
           404
         </Typography>
-        <Typography variant="h6">Page not found</Typography>
+        <Typography variant="h6">{t('common.notFoundTitle')}</Typography>
         <Button component={RouterLink} to="/" variant="contained">
-          Back to dashboard
+          {t('common.backHome')}
         </Button>
       </Stack>
     </Box>

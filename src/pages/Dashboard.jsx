@@ -1,5 +1,6 @@
 import { useSelector } from 'react-redux'
 import { Link as RouterLink } from 'react-router-dom'
+import { useTranslation } from 'react-i18next'
 import {
   Box,
   Card,
@@ -20,54 +21,30 @@ import { displayName } from '../features/auth/roles'
 import { USER_TYPE_LABELS, LEVEL_LABELS, labelFor } from '../constants/enums'
 
 const modules = [
-  {
-    to: '/employees',
-    label: 'Employees',
-    desc: 'Manage staff, roles & specialties',
-    icon: <PeopleIcon fontSize="large" color="primary" />,
-  },
-  {
-    to: '/customers',
-    label: 'Customers',
-    desc: 'Companies, schools & organizations',
-    icon: <BusinessIcon fontSize="large" color="primary" />,
-  },
-  {
-    to: '/projects',
-    label: 'Projects',
-    desc: 'Software projects, tasks & comments',
-    icon: <WorkIcon fontSize="large" color="primary" />,
-  },
-  {
-    to: '/operations',
-    label: 'Operations',
-    desc: 'Sites & service assignments',
-    icon: <PlaceIcon fontSize="large" color="primary" />,
-  },
-  {
-    to: '/chat',
-    label: 'Chat',
-    desc: 'Real-time messaging & documentation',
-    icon: <ChatIcon fontSize="large" color="primary" />,
-  },
+  { key: 'employees', to: '/employees', icon: <PeopleIcon fontSize="large" color="primary" /> },
+  { key: 'customers', to: '/customers', icon: <BusinessIcon fontSize="large" color="primary" /> },
+  { key: 'projects', to: '/projects', icon: <WorkIcon fontSize="large" color="primary" /> },
+  { key: 'operations', to: '/operations', icon: <PlaceIcon fontSize="large" color="primary" /> },
+  { key: 'chat', to: '/chat', icon: <ChatIcon fontSize="large" color="primary" /> },
 ]
 
 export default function Dashboard() {
+  const { t } = useTranslation()
   const user = useSelector(selectCurrentUser)
 
   return (
     <Box>
       <Typography variant="h5" gutterBottom>
-        Welcome back, {displayName(user) || 'there'} 👋
+        {t('dashboard.welcome', { name: displayName(user) })}
       </Typography>
       <Typography variant="body2" color="text.secondary" sx={{ mb: 3 }}>
-        ATME Dienstleistung — Management System
+        {t('dashboard.subtitle')}
       </Typography>
 
       <Card sx={{ mb: 4 }}>
         <CardContent>
           <Typography variant="subtitle2" color="text.secondary" gutterBottom>
-            Your account
+            {t('dashboard.account')}
           </Typography>
           <Stack direction="row" spacing={1} flexWrap="wrap" useFlexGap>
             <Chip label={`@${user?.username}`} />
@@ -85,19 +62,19 @@ export default function Dashboard() {
                 label={labelFor(LEVEL_LABELS, user.level)}
               />
             )}
-            {user?.is_superuser && <Chip color="error" label="Superuser" />}
+            {user?.is_superuser && <Chip color="error" label={t('dashboard.superuser')} />}
             {user?.is_staff && !user?.is_superuser && (
-              <Chip color="warning" label="Staff" />
+              <Chip color="warning" label={t('dashboard.staff')} />
             )}
             {user?.is_active === false && (
-              <Chip color="default" label="Inactive" />
+              <Chip color="default" label={t('dashboard.inactive')} />
             )}
           </Stack>
         </CardContent>
       </Card>
 
       <Typography variant="subtitle1" sx={{ mb: 1.5 }}>
-        Modules
+        {t('dashboard.modulesTitle')}
       </Typography>
       <Grid container spacing={2}>
         {modules.map((m) => (
@@ -112,9 +89,9 @@ export default function Dashboard() {
                   <Stack direction="row" spacing={2} alignItems="center">
                     {m.icon}
                     <Box>
-                      <Typography variant="h6">{m.label}</Typography>
+                      <Typography variant="h6">{t(`modules.${m.key}.label`)}</Typography>
                       <Typography variant="body2" color="text.secondary">
-                        {m.desc}
+                        {t(`modules.${m.key}.desc`)}
                       </Typography>
                     </Box>
                   </Stack>

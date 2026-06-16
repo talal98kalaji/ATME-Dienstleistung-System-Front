@@ -16,7 +16,7 @@ export default function ProtectedRoute({ children, check }) {
   }
   if (check && !check(user)) {
     // Authenticated but not authorised for this route.
-    return <Navigate to="/" replace />
+    return <Navigate to="/app" replace />
   }
   return children
 }

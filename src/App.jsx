@@ -13,7 +13,7 @@ export default function App() {
       <Routes>
         <Route path="/login" element={<Login />} />
 
-        {/* Authenticated app shell */}
+        {/* Authenticated dashboard */}
         <Route
           element={
             <ProtectedRoute>
@@ -22,11 +22,11 @@ export default function App() {
           }
         >
           <Route path="/" element={<Dashboard />} />
-          <Route path="/employees" element={<Placeholder title="Employees" step={3} />} />
-          <Route path="/customers" element={<Placeholder title="Customers" step={4} />} />
-          <Route path="/projects" element={<Placeholder title="Projects" step={5} />} />
-          <Route path="/operations" element={<Placeholder title="Operations" step={6} />} />
-          <Route path="/chat" element={<Placeholder title="Chat" step={7} />} />
+          <Route path="/employees" element={<Placeholder titleKey="modules.employees.label" step={3} />} />
+          <Route path="/customers" element={<Placeholder titleKey="modules.customers.label" step={4} />} />
+          <Route path="/projects" element={<Placeholder titleKey="modules.projects.label" step={5} />} />
+          <Route path="/operations" element={<Placeholder titleKey="modules.operations.label" step={6} />} />
+          <Route path="/chat" element={<Placeholder titleKey="modules.chat.label" step={7} />} />
         </Route>
 
         <Route path="*" element={<NotFound />} />
